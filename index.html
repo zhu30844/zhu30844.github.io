@@ -4,15 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>zhu30844</title>
-<meta name="description" content="Projects by zhu30844: MotionSense, a motion-triggered recorder for the Luckfox Pico Pro Max, and its blog.">
+<meta name="description" content="zhu30844: projects and profile.  MotionSense, a motion-triggered recorder for the Luckfox Pico Pro Max, and its blog.">
 <link rel="canonical" href="https://zhu30844.github.io/">
 <style>
 :root { color-scheme: light dark; --fg: #1f2328; --dim: #59636e; --bg: #fff; --line: #d1d9e0; --link: #0969da; }
 @media (prefers-color-scheme: dark) { :root { --fg: #e6edf3; --dim: #9198a1; --bg: #0d1117; --line: #3d444d; --link: #4493f8; } }
 body { margin: 0 auto; padding: 3rem 1.25rem; max-width: 40rem; color: var(--fg); background: var(--bg);
   font: 16px/1.7 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
-h1 { font-size: 1.8rem; margin: 0 0 2rem; }
-h2 { font-size: 1.15rem; margin: 0; }
+h1 { font-size: 1.8rem; margin: 0; }
+h2 { font-size: 0.85rem; margin: 0 0 0.75rem; color: var(--dim); text-transform: uppercase; letter-spacing: 0.06em; }
+h3 { font-size: 1.15rem; margin: 0; }
+img { max-width: 100%; height: auto; }
+.me { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.me a { flex: none; line-height: 0; }
+.me img { width: 5rem; height: 5rem; border-radius: 50%; border: 1px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.5rem; }
+.cards img { width: 100%; border-radius: 6px; }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 section { padding: 1.25rem 0; border-top: 1px solid var(--line); }
@@ -22,9 +29,20 @@ p { margin: 0.4rem 0; }
 </style>
 </head>
 <body>
+<header class="me">
+<a href="https://github.com/zhu30844"><img src="https://github.com/zhu30844.png" alt="zhu30844's GitHub avatar" width="80" height="80"></a>
+<div>
 <h1>zhu30844</h1>
+<p>👋 Hi, I’m <a href="https://github.com/zhu30844">@zhu30844</a></p>
+</div>
+</header>
 <section>
-<h2>MotionSense</h2>
+<p>📫 How to reach me: <a href="mailto:zhu30844@gmail.com">zhu30844@gmail.com</a></p>
+<p><img src="https://skillicons.dev/icons?i=c,java,go,python,bash,docker,kotlin,figma,mysql,linux,arduino,cmake" alt="C, Java, Go, Python, Bash, Docker, Kotlin, Figma, MySQL, Linux, Arduino, CMake"></p>
+</section>
+<section>
+<h2>Projects</h2>
+<h3>MotionSense</h3>
 <p>A motion-triggered recorder for the Luckfox Pico Pro Max (Rockchip RV1106): one frame a second while nothing moves, full rate when something does.</p>
 <p class="dim" lang="zh-CN">面向 Luckfox Pico Pro Max（Rockchip RV1106）的运动触发录像程序：没有动静时每秒一帧，有运动时全速录制。</p>
 <p class="links">
@@ -32,6 +50,14 @@ p { margin: 0.4rem 0; }
 <a href="/MotionSense/en/">Blog</a>
 <a href="/MotionSense/zh/" lang="zh-CN">博客</a>
 </p>
+</section>
+<section>
+<h2>GitHub</h2>
+<div class="cards">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=zhu30844&amp;theme=radical" alt="GitHub statistics" loading="lazy">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=zhu30844&amp;theme=radical" alt="Repositories per language" loading="lazy">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=zhu30844&amp;theme=radical" alt="Most committed languages" loading="lazy">
+</div>
 </section>
 <section>
 <p class="links">
